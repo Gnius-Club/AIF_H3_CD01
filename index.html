@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 1: Helio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 1:Helio</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Diseñar y liderar una comunidad digital con propósito, promoviendo una cultura de respeto, participación constructiva y responsabilidad ciudadana en línea.</li>
+                                        <li>Practicar la moderación ética de foros y grupos.</li>
+                                        <li>Promover la participación respetuosa y modelar conducta digital positiva.</li>
+                                        <li>Resolver conflictos en línea de manera constructiva.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Redacción de una "Constitución Comunitaria" con 3 artículos fundamentales: Protocolo de Admisión, Ley de Contenido de Valor y Sistema de Justicia.</li>
+                                        <li>"Tweet de Aprendizaje" individual con una filosofía personal de liderazgo o moderación digital.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Explorar las percepciones previas sobre el éxito y el fracaso en comunidades digitales.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: ¿Cuál sobra?</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Vamos a empezar con una autopsia. Piensen en un grupo de WhatsApp, un servidor de Discord o un foro online que alguna vez fue útil, pero que hoy está muerto o es tóxico. En pantalla tienen cuatro posibles 'causas de muerte':1. Falta de Propósito Claro, 2. Moderación Excesiva, 3. Ausencia de Reglas, 4. Miembros Tóxicos.En equipos, discuten y eligen la que consideran la causa raíz, la que provoca las demás. No hay una respuesta única, pero sí argumentos más sólidos que otros.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Interesante. Muchos apuntan a la falta de propósito o la ausencia de reglas como el origen del caos. Exacto. Las comunidades digitales no mueren por accidente, mueren por un fallo de diseño y de liderazgo. Hoy, damos el salto de ser simples miembros a ser los arquitectos de estos espacios. Nuestro objetivo: diseñar una comunidad para prosperar, no para fracasar."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Helio.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien saludando a Ada. Cuando les soliciten qué misión van a desbloquear, la clave es:Misión Helio. 🏛️ Ada los pondrá a explorar comunidades digitales, enfrentándolos a los dilemas de moderación, crecimiento y cultura desde el día cero. El objetivo es que entiendan la responsabilidad que implica crear un espacio para otros.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar un reto de diseño estratégico para crear el marco de gobernanza de una comunidad digital con un propósito de alto impacto.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: El Taller del Arquitecto Comunitario - La Constitución de 'Nexus'.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Bienvenidos al taller. Su reto es diseñar la constitución para 'Nexus', una nueva comunidad digital exclusiva para jóvenes que buscan lanzar proyectos de impacto social (ecología, salud mental, educación). Esta comunidad debe ser un espacio de colaboración de élite, no un simple grupo de chat. Un mal diseño resultará en ruido y proyectos fallidos. Un buen diseño podría cambiar el mundo. Su misión: redactar los 3 artículos fundamentales de su constitución."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Redacción de los Artículos Fundacionales.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“En equipos, redacten los 3 artículos clave de su constitución. No quiero reglas genéricas. Quiero políticas de operación precisas y estratégicas. <br>
+                                <ol>
+                                    <li>Artículo I - El Protocolo de Admisión: ¿Cómo se une alguien a 'Nexus'? ¿Está abierto para todos o requiere una solicitud? Si hay solicitud, ¿qué se pide? (Ej: 'Para ser admitido, el candidato debe presentar un borrador de su proyecto de impacto social y pasar una breve entrevista con un moderador para asegurar la alineación de valores'). Esto define la calidad de los miembros desde el inicio.</li> 
+                                    <li>Artículo II - La Ley de Contenido de Valor: ¿Cómo se aseguran de que las conversaciones sean productivas? ¿Qué tipo de contenido está prohibido y cuál se promueve? (Ej: 'Se prohíbe la autopromoción vacía. Cada publicación debe incluir una pregunta para la comunidad, una solicitud de retroalimentación específica o un recurso útil para otros miembros').</li> 
+                                    <li>Artículo III - El Sistema de Justicia: ¿Cómo se manejan los conflictos y la toxicidad? ¿Cuál es el proceso? (Ej: 'Un primer conflicto se media en privado. Un segundo resulta en suspensión de 1 semana. Un tercero, en expulsión permanente. Las decisiones de los moderadores son apelables ante un consejo de 3 miembros elegidos por la comunidad').</li>
+                                </ol> 
+                                 Redacten sus artículos. Tienen 5 minutos.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: El Pitch Fundacional.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Ahora, el pitch. Un vocero de cada equipo tiene 90 segundos para presentar su visión de 'Nexus'. No solo lean los artículos. Defiendan su diseño. ¿Por qué su protocolo de admisión creará una comunidad más fuerte? ¿Por qué su sistema de justicia es el más equitativo? Convenzan a la sala de que su constitución es la que tiene el mayor potencial para generar un impacto real y duradero".</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar el aprendizaje en un principio personal de liderazgo digital.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Ticket de Salida: Principio de Liderazgo.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Para concluir, vamos a forjar un principio personal. Redacten un tweet que no resuma la clase, sino que defina su filosofía personal de liderazgo o moderación en una comunidad digital. <br> 📣Ejemplo del maestro: La moderación no es censura, es curación. Mi rol no es silenciar voces, es elevar la calidad de la conversación. #LiderazgoConstructivo<br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 11. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su principio de liderazgo con un compañero. Analicen cómo sus filosofías se complementan. Un buen líder también aprende de otros líderes".</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 12. Cierre de Misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy no diseñaron un grupo de chat, sentaron las bases de una comunidad. Entendieron que los espacios digitales exitosos no surgen por casualidad, sino por un diseño intencional y un liderazgo consciente. Esa es la esencia del liderazgo del siglo XXI. Misión completada. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
